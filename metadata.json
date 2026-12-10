@@ -1,0 +1,8 @@
+{
+  "name": "Official Gold Partner — Daikin 3D Emblem",
+  "description": "Interactive TypeScript 3D animation showcasing the Official Gold Partner Daikin Airconditioning emblem with sculpted gold lion, spinning condenser fan, and website embed export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
